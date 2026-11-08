@@ -4,6 +4,25 @@
 Test builds (`-beta`) reach only a Fabrik set to get test versions; the same changes then come out for everyone.  
 Bản thử (`-beta`) chỉ đến Fabrik đã bật nhận bản thử; sau đó các thay đổi này ra bản chính thức cho mọi người.
 
+## 1.5.12
+
+- Splitter: By colour is one card: click the colours you want, preview, then Split; the borders stay exactly as painted, and the cut faces come out smooth and take their own part's colour.
+  Splitter: Theo màu giờ là một thẻ: bấm chọn màu, xem trước rồi Tách; đường viền giữ đúng như đã tô, và mặt cắt ra mịn, mang màu của chính phần đó.
+- Splitter: By colour places pins like the other cut tools: Show pins, then drag a pin, or press M to move it and S to size it; each pin is drawn as the shape that will be cut, and Undo steps through the pins before it touches the model.
+  Splitter: Theo màu đặt chốt như các công cụ cắt khác: Xem chốt, rồi kéo chốt, hoặc bấm M để dời và S để đổi cỡ; mỗi chốt được vẽ đúng hình sẽ cắt, và Hoàn tác lùi qua các chốt trước khi đụng tới mô hình.
+- Splitter: Loop cuts along the model's own surface, much faster (half a second where it took up to a minute), and a Circle can be pushed in as a plug.
+  Splitter: Vòng cắt theo chính bề mặt mô hình, nhanh hơn nhiều (nửa giây ở chỗ trước mất tới một phút), và một Hình tròn có thể ấn vào thành nút bịt.
+- Splitter: a small plug (an eye in a ball) is cut instead of refused.
+  Splitter: nút bịt nhỏ (con mắt trên quả bóng) giờ được cắt thay vì bị từ chối.
+- Splitter: Add pins has Holes: a hole for a magnet, a steel pin or a rod, with the matching hole in the part it touches.
+  Splitter: Thêm chốt có Lỗ: lỗ cho nam châm, chốt thép hay thanh, kèm lỗ khớp ở phần tiếp giáp.
+- Splitter: Paint > Shape can cut out, make a flat pocket, or keep only the shape.
+  Splitter: Tô vùng > Hình dạng có thể khoét thủng, tạo hốc đáy phẳng, hoặc chỉ giữ lại phần hình.
+- Splitter: an imported file's objects move together as one group, and the group takes the file's name.
+  Splitter: các vật trong một tệp nhập vào di chuyển cùng nhau thành một nhóm, và nhóm mang tên của tệp.
+- Splitter: painting no longer lags on big models, and Repair closes models it used to leave with bad edges.
+  Splitter: tô màu không còn giật trên mô hình lớn, và Sửa lỗi giờ khép kín được những mô hình trước đây còn sót cạnh lỗi.
+
 ## 1.5.11
 
 - Splitter: Loop and Line now cut together, so a ring and a surface can part a model that neither parts alone, and one Cuts list manages them, tagged by tool.
