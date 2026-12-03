@@ -4,6 +4,25 @@
 Test builds (`-beta`) reach only a Fabrik set to get test versions; the same changes then come out for everyone.  
 Bản thử (`-beta`) chỉ đến Fabrik đã bật nhận bản thử; sau đó các thay đổi này ra bản chính thức cho mọi người.
 
+## 1.5.13
+
+- New app, Colour Mixer: pick a colour and get an airbrush paint recipe from the paints you own, with a colour wheel, practice levels, a notebook and layered effects.
+  Ứng dụng mới, Pha màu: chọn một màu và nhận công thức pha sơn airbrush từ chính các loại sơn bạn có, kèm bánh xe màu, các cấp luyện tập, sổ ghi chép và hiệu ứng nhiều lớp.
+- Maker: a flexi hinge you can add to a model, and lamps: a lamp shade with a wave hole pattern and a lamp figure.
+  Maker: bản lề dẻo gắn được vào mô hình, và đèn: chao đèn có hoa văn lỗ hình sóng cùng tượng đèn.
+- Splitter: flat cuts are made directly instead of by the boolean engine, so a big model cuts in seconds, and every cut is checked for parts you can print; a cut never leaves an open part.
+  Splitter: mặt cắt phẳng được tạo trực tiếp thay vì qua bộ tính khối, nên mô hình lớn cắt trong vài giây, và mỗi lần cắt đều được kiểm tra xem các phần có in được không; vết cắt không bao giờ để lại phần hở.
+- Splitter: a Loop ring follows the line you drew, a push is checked as soon as you set its depth (with a safe depth to use), and a ring that does not part the model reaches across until it does.
+  Splitter: vòng cắt Vòng đi đúng theo nét bạn vẽ, độ ấn được kiểm tra ngay khi đặt độ sâu (kèm độ sâu an toàn nên dùng), và vòng chưa tách được mô hình sẽ vươn ngang cho tới khi tách được.
+- Splitter: the part that comes off shows live while you draw, rings round each leg free a figure from its base, Across wraps a ring round a limb, rings can be named and pins turned with R.
+  Splitter: phần sẽ tách ra hiện trực tiếp khi bạn vẽ, các vòng quanh từng chân tách tượng khỏi đế, Ngang quấn một vòng quanh chi, vòng đặt tên được và chốt xoay được bằng R.
+- Splitter: Dovetail joint for Line and straight cuts, Auto regions splits a figure along its grooves, and a Circle plug can end rounded so it slides into its socket.
+  Splitter: mộng đuôi én cho Đường và các vết cắt thẳng, Vùng tự động tách tượng theo các rãnh của nó, và nút bịt Hình tròn có thể bo tròn đầu để trượt vào lỗ.
+- Splitter: Repair never changes the shape, the status bar shows the size of what is selected with the printer's build volume, and a crashed cutting engine restarts by itself.
+  Splitter: Sửa lỗi không bao giờ làm đổi hình dạng, thanh trạng thái hiện kích thước vật đang chọn cùng khung in của máy, và bộ cắt bị treo sẽ tự khởi động lại.
+- Spotter: printer errors reach Telegram in plain words, and stopping, pausing or resuming a U1 no longer reports a false failure.
+  Spotter: lỗi của máy in gửi lên Telegram bằng lời dễ hiểu, và dừng, tạm dừng hay tiếp tục U1 không còn báo lỗi nhầm.
+
 ## 1.5.12
 
 - Splitter: By colour is one card: click the colours you want, preview, then Split; the borders stay exactly as painted, and the cut faces come out smooth and take their own part's colour.
