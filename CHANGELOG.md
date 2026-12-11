@@ -4,6 +4,23 @@
 Test builds (`-beta`) reach only a Fabrik set to get test versions; the same changes then come out for everyone.  
 Bản thử (`-beta`) chỉ đến Fabrik đã bật nhận bản thử; sau đó các thay đổi này ra bản chính thức cho mọi người.
 
+## 1.5.14
+
+- Splitter: one Cut tool in place of the old cut tools: Straight, Curved and Polygon lines drawn on the model, or Colour to cut along a painted colour's edge; Cut now or Draft, keep the original, spread the parts.
+  Splitter: một công cụ Cắt thay cho các công cụ cắt cũ: vẽ đường Thẳng, Cong hay Đa giác lên mô hình, hoặc Màu để cắt theo mép vùng màu đã tô; Cắt ngay hoặc Nháp, giữ bản gốc, tách giãn các phần.
+- Splitter: pins and sockets across every cut, sized from the cut face: tapered, cylinder, bullet or key.
+  Splitter: chốt và lỗ khớp trên mọi vết cắt, cỡ theo mặt cắt: côn, trụ, đầu đạn hoặc khóa.
+- Splitter: Line, Loop, Grid, By colour, Fit the bed, Auto regions and the other old cut tools are gone; the new Cut tool does their work.
+  Splitter: Đường, Vòng, Lưới, Theo màu, Vừa bàn in, Vùng tự động và các công cụ cắt cũ khác đã bỏ; công cụ Cắt mới làm thay việc của chúng.
+- Splitter: exported parts land on the slicer's bed instead of half off it, and a part cut by colour goes out in that one colour.
+  Splitter: các phần xuất ra nằm gọn trên bàn in của slicer thay vì lòi ra ngoài một nửa, và phần cắt theo màu được xuất với đúng một màu đó.
+- Splitter: a short first-use walkthrough of Cut, and Ctrl+Z undoes a colour cut.
+  Splitter: hướng dẫn ngắn khi dùng Cắt lần đầu, và Ctrl+Z hoàn tác vết cắt theo màu.
+- Spotter: with a local AI model (Ollama) on the PC, a failure alert says in one line what its photo shows.
+  Spotter: nếu máy tính có mô hình AI cục bộ (Ollama), mỗi cảnh báo lỗi kèm một dòng mô tả ảnh chụp.
+- Spotter: Settings > Alert history keeps the last 60 alerts with their photo; mark each a real failure or a false alarm, and the AI line learns from your answers.
+  Spotter: Cài đặt > Lịch sử cảnh báo giữ 60 cảnh báo gần nhất kèm ảnh; đánh dấu từng cái là lỗi thật hay báo nhầm, và dòng AI học theo câu trả lời của bạn.
+
 ## 1.5.13
 
 - New app, Colour Mixer: pick a colour and get an airbrush paint recipe from the paints you own, with a colour wheel, practice levels, a notebook and layered effects.
