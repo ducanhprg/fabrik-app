@@ -4,6 +4,27 @@
 Test builds (`-beta`) reach only a Fabrik set to get test versions; the same changes then come out for everyone.  
 Bản thử (`-beta`) chỉ đến Fabrik đã bật nhận bản thử; sau đó các thay đổi này ra bản chính thức cho mọi người.
 
+## 1.5.15
+
+- Splitter: Grooves in Cut: click an ear, an arm or a hat and it comes off along the groove round it, or All parts finds and cuts every part at once.
+  Splitter: Rãnh trong Cắt: nhấp vào tai, tay hay mũ và nó tách ra theo rãnh quanh nó, hoặc Mọi phần tìm và cắt mọi phần cùng lúc.
+- Splitter: Patch: click an eye, a badge or a stripe and it comes off as a thin plate with a pocket that fits it.
+  Splitter: Mảng: bấm vào con mắt, huy hiệu hay vạch sọc và nó tách ra thành miếng mỏng có hốc lắp vừa khít.
+- Splitter: Closed outside line: no gap where the cut shows, the room the parts need is kept inside.
+  Splitter: Đường ngoài khép kín: không hở ở chỗ thấy đường cắt, khoảng hở cần thiết nằm bên trong.
+- Splitter: change a joint after the cut (pin, shape, size, clearance, side) without cutting again; left and right twins get the same pin.
+  Splitter: đổi mối nối sau khi cắt (chốt, hình dạng, cỡ, khe hở, bên) mà không phải cắt lại; hai phần trái và phải giống nhau có cùng cỡ chốt.
+- Splitter: Check parts shows how the parts join, the order to assemble them, and what will not come apart or may break; parts can also spread in that order.
+  Splitter: Kiểm tra các phần cho thấy các phần nối thế nào, thứ tự ghép, và chỗ nào không tháo được hay dễ gãy; các phần cũng tách ra theo thứ tự đó.
+- Splitter: Colours in Print: fewer colours on a painted model so it fits your filament slots, and smooth lines between colours.
+  Splitter: Màu trong In: bớt màu cho mô hình đã tô để vừa số khe nhựa, và làm mượt đường ranh giữa các màu.
+- Splitter: fixed: a 3MF opened right after the start was refused, and a plug could get a side pin that locked it in its hole.
+  Splitter: đã sửa: file 3MF mở ngay sau khi khởi động bị từ chối, và nút cắt ra có thể bị chốt ngang khóa trong lỗ.
+- Spotter: follows a printer that moves to a new network address, and says when another printer answers at the old one.
+  Spotter: tự theo máy in khi nó đổi địa chỉ mạng, và báo khi một máy in khác trả lời ở địa chỉ cũ.
+- Spotter: the print-started alert warns when filament tangle detection is off on a Snapmaker U1.
+  Spotter: thông báo bắt đầu in cảnh báo khi phát hiện rối nhựa đang tắt trên Snapmaker U1.
+
 ## 1.5.14
 
 - Splitter: one Cut tool in place of the old cut tools: Straight, Curved and Polygon lines drawn on the model, or Colour to cut along a painted colour's edge; Cut now or Draft, keep the original, spread the parts.
